@@ -1,6 +1,6 @@
 # YelpReviewProject
 
-This project analyzes Yelp review data to predict business ratings and visualize user/business trends.
+This project analyzes Yelp review data to predict business ratings and visualize user/business trends. Additionally we created a classification model for predicting the rating of customer reviews based on the textual data provided in the review using a pretrained BERT model for NLP.
 
 ## Project Structure
 - `predict_rating.py`: Script for predicting business ratings using review data.
