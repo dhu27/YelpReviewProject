@@ -1,0 +1,17 @@
+/data
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# OS-specific files
+.DS_Store
+
+# Log and output files
+logs/
+
+
+# Large dataset files (optional, uncomment if needed)
+data/
